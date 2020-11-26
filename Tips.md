@@ -33,3 +33,6 @@ Building wheel for PyAudio (setup.py) ... error
 $ sudo apt-get install portaudio19-dev python3-pyaudio
 $ python -m pip install -r requirements.txt
 ```
+
+## Windowsにてsshが動作しない
+NODE_MODULE_VERSIONの違いが原因らしい。`npm install`した後に`./node_modules/.bin/electron-rebuild`をしてみてください。
