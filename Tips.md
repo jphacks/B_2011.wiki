@@ -33,3 +33,11 @@ Building wheel for PyAudio (setup.py) ... error
 $ sudo apt-get install portaudio19-dev python3-pyaudio
 $ python -m pip install -r requirements.txt
 ```
+
+## voice_recognitionモジュールを動かすには
+
+```
+$ sudo apt install liblzma-dev
+$ pyenv uninstall 3.8.6
+$ pyenv install 3.8.6
+```
